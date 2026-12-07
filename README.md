@@ -2,9 +2,11 @@
 
 [![Profile views of carlosEA28](https://gitshine.com/views/carlosEA28?style=badge&theme=dark)](https://gitshine.com/widgets)
 
-- 🔭 I'm working on Tapyr(opensource), an Declarative API-to-metrics gateway for cloud-managed network gear
-- 🌱 I'm learning AI and Devops
+## Open Source Contributions
 
+| Project | What I did | Links |
+| --- | --- | --- |
+| **[Tapyr](https://github.com/Kentrow/tapyr)** · 3 merged PRs | Added `--output json` to `tapyr version` for scripts and CI while preserving the default text output. Added a `VALIDATION` column to `tapyr provider list` to show whether providers declare validation on a real platform or in a simulator. Packaged Bash, Zsh, and Fish completions for release archives, `.deb` and `.rpm` packages, and Homebrew, with end-to-end package checks on Debian and Fedora. | [#155](https://github.com/Kentrow/tapyr/pull/155) · [#163](https://github.com/Kentrow/tapyr/pull/163) · [#169](https://github.com/Kentrow/tapyr/pull/169) |
 ## Tech I use
 
 [![Skills](https://gitshine.com/skills?i=golang,typescript,spring,react,postgres,githubactions,terraform,aws,docker,langchain&theme=dark)](https://gitshine.com/widgets)
