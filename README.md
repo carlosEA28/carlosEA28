@@ -13,8 +13,11 @@
 
 [![carlosEA28's GitHub stats](https://gitshine.com/card/carlosEA28?theme=dark)](https://gitshine.com/stats/carlosEA28)
 
+[![carlosEA28's GitHub achievements](https://gitshine.com/card/carlosEA28?layout=achievements)](https://gitshine.com/achievements/carlosEA28)
+
 See my year on GitHub: [carlosEA28's GitHub Wrapped](https://gitshine.com/wrapped/carlosEA28)
 
 ## Find me
 
 [LinkedIn](https://www.linkedin.com/in/carloseduardoaduarte) · [Email](mailto:carloseaduarte28@gmail.com)
+
